@@ -1,0 +1,34 @@
+{
+ "id": "r1001",
+ "kicker": "环境",
+ "title": "Why Cities Are Planting Tiny Forests",
+ "titleZh": "城市为什么开始种「微型森林」",
+ "source": "BBC Future",
+ "date": "12月17日",
+ "level": "中阶",
+ "seed": 71,
+ "intro": "在停车场边、街角空地和废弃铁轨旁，一片片只有网球场大小的微型森林正在改变城市的夏天。",
+ "paras": [
+  {
+   "en": "On a narrow strip of land beside a busy road, a few hundred young trees are growing closer together than they would in a wild forest. The patch is smaller than a tennis court, yet on a hot afternoon the air beneath it feels several degrees cooler than the pavement outside.",
+   "zh": "在一条繁忙马路旁的狭长地带上，几百棵小树比在野生森林里长得更密。这片地比网球场还小，但在炎热的午后，树荫下的空气比外面的人行道凉快好几度。"
+  },
+  {
+   "en": "The idea is called a tiny forest, and it is spreading from Japan to Europe and North America. Volunteers plant native species at high density, then let the trees compete for light and water. Supporters say the method produces faster growth and a surprising amount of wildlife in very little space.",
+   "zh": "这个想法被称为「微型森林」，正从日本传播到欧洲和北美。志愿者高密度地种下本地树种，然后让树木彼此争夺阳光和水分。支持者说，这种方法能让树木长得更快，并在很小的空间里养活数量惊人的野生动物。"
+  },
+  {
+   "en": "Not everyone is convinced. Some ecologists warn that a crowded patch of saplings is not a real forest, and that cities still need large, connected green spaces to protect biodiversity. A tiny forest, they argue, should be a supplement rather than a substitute.",
+   "zh": "并非所有人都信服。一些生态学家提醒，一片拥挤的幼苗地并不是真正的森林，城市仍然需要大面积、连通的绿地来保护生物多样性。他们认为，微型森林应当是补充，而不是替代。"
+  },
+  {
+   "en": "For city dwellers, though, the appeal is immediate: shade, birdsong and a small pause in the middle of a block. The forest does not ask for much room. It only asks the city to stop treating every empty corner as a place for another car.",
+   "zh": "不过对城市居民来说，它的吸引力很直接：树荫、鸟鸣，以及街区中间一小段可以停下来的地方。微型森林要的地方并不多，它只要求城市别再想把每个空角落都变成又一个停车位。"
+  }
+ ],
+ "words": 190,
+ "minutes": 1,
+ "url": "",
+ "exam": "",
+ "rev": 1
+}
